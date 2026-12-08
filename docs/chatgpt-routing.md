@@ -100,7 +100,7 @@ Grok Bot 官网和 Grok 登录由现有后缀覆盖。桌面端还使用 Cursor 
 ChatGPT = select,你的代理节点或策略组
 
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/zt001110/me/master/rule/chatgpt.list,ChatGPT,update-interval=86400
+RULE-SET,https://raw.githubusercontent.com/zt001110/me/master/rule/chatgpt.list,ChatGPT,update-interval=86400,no-resolve
 ```
 
 把这一行放在 AI、全球代理、微软、直连、去广告等规则之前。
@@ -152,7 +152,7 @@ Azure 和 Windows 宽泛后缀改为带排除条件的逻辑规则，
 只排除本文件已覆盖的主机或子域名范围，保留其他主机的原分流。
 这部分使用 Surge 的 `AND` / `NOT` 嵌套语法，其他客户端的转换兼容性未实测。
 
-语音 IP 规则匹配官方清单的具体地址，并带 `no-resolve`。
+语音 IP 规则匹配官方清单的具体地址。`no-resolve` 由 Surge 配置中的外层 `RULE-SET` 控制。
 没有添加整个 Azure / Cloudflare / DigitalOcean 网段或 ASN。
 更新官方语音 IP 快照并重算文件统计：
 

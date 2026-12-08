@@ -22,7 +22,7 @@ for (const entry of data.prefixes) {
   const [address, bits, extra] = prefix.split("/");
   assert(!extra && isIP(address) === family && /^\d+$/.test(bits ?? ""), `Invalid prefix: ${prefix}`);
   assert(Number(bits) <= (family === 4 ? 32 : 128), `Invalid mask: ${prefix}`);
-  rules.add(`${family === 4 ? "IP-CIDR" : "IP-CIDR6"},${prefix},no-resolve`);
+  rules.add(`${family === 4 ? "IP-CIDR" : "IP-CIDR6"},${prefix}`);
 }
 
 let text = await readFile(target, "utf8");
