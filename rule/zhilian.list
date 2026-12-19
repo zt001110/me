@@ -52,3 +52,9 @@ DOMAIN-SUFFIX,1password.com
 # Router managed 路由器管理域名
 DOMAIN-SUFFIX,mlitm.cc
 DOMAIN-SUFFIX,iill.ml
+
+# 115 网盘
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,webapi.115.com
+DOMAIN-SUFFIX,v.115.com
+DOMAIN-SUFFIX,cpats01.115.com
