@@ -65,7 +65,7 @@ Devin Desktop 的官方网络清单还列出 Google 登录所用的 `googleapis.
 只加入 Devin Desktop 登录页（`windsurf.com` 的 Firebase Auth）实际请求的主机：
 `identitytoolkit.googleapis.com`、`securetoken.googleapis.com`、
 `content-firebaseappcheck.googleapis.com`、`exa2-fb170.firebaseapp.com` 和 `apis.google.com`。
-Google 账号授权页 `accounts.google.com` 已在 Claude 段列出。`Google.list` 中对应的通用规则排除了这些主机。
+Google 账号授权页 `accounts.google.com` 已在 Claude 段列出。`Google.list` 的通用规则排在上述精确匹配之后。
 企业自定义 SSO 和第三方集成的域名取决于实际配置。
 
 - [Devin Desktop 官方网络清单](https://docs.devin.ai/desktop/devin-desktop-faq#what-is-the-full-list-of-hostnames-we-should-allow)
@@ -105,13 +105,13 @@ Grok Bot 官网和 Grok 登录由现有后缀覆盖。桌面端还使用 Cursor 
 
 参考来源：`v2fly/domain-list-community` 的 `data/google-deepmind` 清单及 Antigravity / Cloud Code 官方与预发端点；核对日期：2026-12-25。
 
-原 `rule/Google.list` 保留并汇总非 AI 的 Google 常规规则，按用途清晰拆分如下：
+按 [Antigravity 官方网络清单](https://antigravity.google/docs/business/networking/) 补充客户端和 CLI 更新、企业编排、区域与 mTLS 接口。另覆盖 Jules、Stitch、Gemini Cloud Assist、Vertex AI 专用推理以及文档、视觉、语音等 Cloud AI API。共享 OAuth、资源管理与通用 API 主机沿用原策略。
 
-- 非 AI 的 Google 常规规则统一留在 `rule/Google.list`（含原 `Global.list` 中的 `goog`、`appspot.com`、`firebaseio.com`、`1e100` 等条目）。
-- `Google.list` 中的 `google.com`、`googleapis.com`、`gstatic.com`、`withgoogle.com`、`firebaseapp.com`、`googlesource.com`、`google.dev` 和 `goog` 均改为 Surge `AND` / `NOT` 逻辑规则，排除 `chatgpt.list` 已覆盖的所有对应主机、后缀或通配范围，避免交叉覆盖。
-- YouTube 缺失的核心视频域名 `googlevideo.com`、`video.google.com` 归入 `rule/GlobalMedia.list`。
-- Gmail（`gmail.com`）保留在 `rule/Global.list`（并移除了 `imap`/`pop`/`smtp.gmail.com` 冗余子域）。
-- 原误放在 `Google.list` 的沉浸式翻译 3 条规则迁入 `rule/AI.list`。
+`rule/chatgpt.list` 必须排在 `rule/Google.list` 前。桃子配置分别使用 🔮 ChatGPT 和 ✨ AI平台。Google 通用后缀承接剩余请求，无需维护逐项排除表。
+
+- YouTube、YouTube Music、视频 CDN、缩略图与原有网段从 GlobalMedia 汇入 Google。使用明确的域名后缀，避免 youtube 关键词误匹配第三方网站。
+- Gmail 与 Google Mail 使用域名后缀覆盖邮件客户端。网页与 API 由 google.com 和 googleapis.com 覆盖。
+- 沉浸式翻译仍在 `rule/AI.list`。
 
 ## 使用
 

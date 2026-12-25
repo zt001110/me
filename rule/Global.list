@@ -2,19 +2,16 @@
 # AUTHOR: MLITM
 # REPO: https://github.com/zt001110/me
 # UPDATED: 2026-12-25
-# DOMAIN: 78
-# DOMAIN-SUFFIX: 6168
+# DOMAIN: 75
+# DOMAIN-SUFFIX: 6167
 # DOMAIN-KEYWORD: 27
 # AND: 21
 # IP-CIDR: 301
 # IP-CIDR6: 28
 # PROCESS-NAME: 24
-# TOTAL: 6647
+# TOTAL: 6643
 
 DOMAIN-SUFFIX,yzt.moe
-DOMAIN,yt3.ggpht.com
-DOMAIN,i.ytimg.com
-DOMAIN,s.ytimg.com
 
 # NAME: Global
 # AUTHOR: MLITM
@@ -250,7 +247,6 @@ DOMAIN-SUFFIX,dialogflow.com
 DOMAIN-SUFFIX,feedburner.com
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,getoutline.org
-DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gmodules.com
 DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,on2.com

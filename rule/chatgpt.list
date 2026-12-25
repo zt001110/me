@@ -2,15 +2,15 @@
 # 作者: MLITM
 # 仓库: https://github.com/zt001110/me
 # 更新日期: 2026-12-25
-# 精确域名: 82
-# 域名后缀: 120
-# 域名通配: 2
+# 精确域名: 110
+# 域名后缀: 121
+# 域名通配: 8
 # 域名关键词: 3
 # 逻辑规则: 2
 # IPv4 规则: 406
 # IPv6 规则: 1
 # ASN 规则: 2
-# 规则总数: 618
+# 规则总数: 653
 #
 # 用于 Surge 规则集；放在 AI、全球分流、直连和拦截规则之前。
 # 保留原 OpenAI 分段的接口和 Sora 范围，因为它们共用部分服务。
@@ -208,6 +208,49 @@ DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,studio.firebase.google.com
 DOMAIN-SUFFIX,colab.google
 DOMAIN-SUFFIX,colab.research.google.com
+
+# Antigravity 客户端与 CLI 更新
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# Antigravity 企业版、Gemini Platform 与 Discovery Engine
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
+DOMAIN,discoveryengine.mtls.googleapis.com
+DOMAIN,us-discoveryengine.mtls.googleapis.com
+DOMAIN,eu-discoveryengine.mtls.googleapis.com
+
+# Jules、Stitch、Gemini Cloud Assist 与 Vertex AI
+DOMAIN,jules.googleapis.com
+DOMAIN,stitch.googleapis.com
+DOMAIN,geminicloudassist.googleapis.com
+DOMAIN-SUFFIX,prediction.vertexai.goog
+
+# Google Cloud AI API 与区域端点
+DOMAIN,documentai.googleapis.com
+DOMAIN-WILDCARD,*-documentai.googleapis.com
+DOMAIN,vision.googleapis.com
+DOMAIN,speech.googleapis.com
+DOMAIN,texttospeech.googleapis.com
+DOMAIN,language.googleapis.com
+DOMAIN,videointelligence.googleapis.com
+DOMAIN,automl.googleapis.com
+DOMAIN,dialogflow.googleapis.com
+DOMAIN,notebooks.googleapis.com
+DOMAIN,ml.googleapis.com
+DOMAIN-WILDCARD,*-vision.googleapis.com
+DOMAIN-WILDCARD,*-speech.googleapis.com
+DOMAIN-WILDCARD,*-texttospeech.googleapis.com
+DOMAIN-WILDCARD,*-dialogflow.googleapis.com
+DOMAIN-WILDCARD,*-automl.googleapis.com
 
 # Azure 内容分发、文件存储和异步长连接；不匹配整个 Azure 平台。
 AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
