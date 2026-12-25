@@ -1,13 +1,13 @@
 # NAME: chinese
 # AUTHOR: MLITM
 # REPO: https://github.com/zt001110/me
-# UPDATED: 2026-11-25
-# DOMAIN: 19
-# DOMAIN-SUFFIX: 3478
+# UPDATED: 2026-12-25
+# DOMAIN: 18
+# DOMAIN-SUFFIX: 3472
 # DOMAIN-KEYWORD: 8
-# IP-CIDR: 10
+# IP-CIDR: 9
 # IP-CIDR6: 4
-# TOTAL: 3519
+# TOTAL: 3511
 
 # 原有直连选择统一维护于此；名称不表示这些服务均属于国内网站。
 # 用途记录及未确认条目见 docs/direct-routing.md；其他服务列表排除这些域名。
@@ -50,7 +50,6 @@ DOMAIN,badjs.weixinbridge.com
 DOMAIN-SUFFIX,huaban.com
 
 DOMAIN-SUFFIX,seagm.com
-DOMAIN,gateway.icloud.com
 DOMAIN,analytics.strava.com
 DOMAIN,client.amplifi.com
 DOMAIN,download.jetbrains.com
@@ -74,7 +73,6 @@ DOMAIN-SUFFIX,11467.com
 DOMAIN-SUFFIX,114chn.com
 DOMAIN-SUFFIX,114piaowu.com
 DOMAIN-SUFFIX,114shouji.com
-DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com
 DOMAIN-SUFFIX,115cdn.net
 DOMAIN-SUFFIX,115img.com
@@ -623,11 +621,9 @@ DOMAIN-SUFFIX,bytedance.net
 DOMAIN-SUFFIX,bytedanceapi.com
 DOMAIN-SUFFIX,bytedns.net
 DOMAIN-SUFFIX,bytedns1.com
-DOMAIN-SUFFIX,bytednsdoc.com
 DOMAIN-SUFFIX,bytefcdn.com
 DOMAIN-SUFFIX,bytegoofy.com
 DOMAIN-SUFFIX,bytegslb.com
-DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytelb.net
 DOMAIN-SUFFIX,bytescm.com
 DOMAIN-SUFFIX,bytetcc.com
@@ -1168,7 +1164,6 @@ DOMAIN-SUFFIX,douban.com
 DOMAIN-SUFFIX,douban.fm
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,douxie.com
-DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyinliving.com
 DOMAIN-SUFFIX,downcc.com
 DOMAIN-SUFFIX,downxia.com
@@ -1683,7 +1678,6 @@ DOMAIN-SUFFIX,idongdong.com
 DOMAIN-SUFFIX,idqqimg.com
 DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,iemiq.com
-DOMAIN-SUFFIX,iesdouyin.com
 DOMAIN-SUFFIX,ifanr.com
 DOMAIN-SUFFIX,ifanr.in
 DOMAIN-SUFFIX,ifanrusercontent.com
@@ -1997,7 +1991,6 @@ DOMAIN-SUFFIX,kuaidi100.com
 DOMAIN-SUFFIX,kuaiduizuoye.com
 DOMAIN-SUFFIX,kuaihou.com
 DOMAIN-SUFFIX,kuaikanmanhua.com
-DOMAIN-SUFFIX,kuaishou.com
 DOMAIN-SUFFIX,kuaizhan.com
 DOMAIN-SUFFIX,kuangxiangit.com
 DOMAIN-SUFFIX,kunlunaq.com
@@ -3533,7 +3526,6 @@ IP-CIDR,101.32.96.0/20
 IP-CIDR,119.28.28.28/32
 IP-CIDR,129.226.0.0/16
 IP-CIDR,182.254.116.0/24
-IP-CIDR,183.128.0.0/11
 IP-CIDR,185.188.32.0/22
 IP-CIDR,203.205.238.0/23
 IP-CIDR,203.205.254.0/23

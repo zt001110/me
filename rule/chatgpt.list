@@ -1,16 +1,16 @@
-# 名称: ChatGPT / Codex / Claude / Devin / Grok / ClawChat
+# 名称: ChatGPT / Codex / Claude / Devin / Grok / ClawChat / Google AI
 # 作者: MLITM
 # 仓库: https://github.com/zt001110/me
-# 更新日期: 2026-11-24
-# 精确域名: 48
-# 域名后缀: 82
-# 域名通配: 1
+# 更新日期: 2026-12-25
+# 精确域名: 82
+# 域名后缀: 120
+# 域名通配: 2
 # 域名关键词: 3
 # 逻辑规则: 2
 # IPv4 规则: 406
 # IPv6 规则: 1
 # ASN 规则: 2
-# 规则总数: 545
+# 规则总数: 618
 #
 # 用于 Surge 规则集；放在 AI、全球分流、直连和拦截规则之前。
 # 保留原 OpenAI 分段的接口和 Sora 范围，因为它们共用部分服务。
@@ -125,6 +125,89 @@ DOMAIN,downloads.cursor.com
 DOMAIN-SUFFIX,clawling.com
 DOMAIN-SUFFIX,clawling.chat
 DOMAIN-SUFFIX,apps.clawling.io
+
+# Google Antigravity：官网、功能开关、后端与静态资源，及 Cloud Code 生产/预发端点。
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,autopush-cloudcode-pa.googleapis.com
+
+# Gemini 网页、移动端、API、Google Workspace AI 侧边栏与端侧模型优化。
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,optimizationguide-pa.googleapis.com
+
+# Google AI Studio / MakerSuite / DeepMind / Gemma。
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+
+# Gemini Code Assist、Android Studio AI 与 Vertex AI。
+DOMAIN-SUFFIX,codeassist.google.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-WILDCARD,*-aiplatform.googleapis.com
+
+# NotebookLM、Jules、Stitch、Google Labs / Flow / Opal、Firebase Studio (IDX) 与 Colab。
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,opal.withgoogle.com
+DOMAIN-SUFFIX,idx.google.com
+DOMAIN-SUFFIX,idx.dev
+DOMAIN-SUFFIX,studio.firebase.google.com
+DOMAIN-SUFFIX,colab.google
+DOMAIN-SUFFIX,colab.research.google.com
 
 # Azure 内容分发、文件存储和异步长连接；不匹配整个 Azure 平台。
 AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))

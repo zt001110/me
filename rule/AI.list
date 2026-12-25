@@ -1,14 +1,14 @@
 # NAME: AI
 # AUTHOR: MLITM
 # REPO: https://github.com/zt001110/me
-# UPDATED: 2026-11-19
-# DOMAIN: 48
+# UPDATED: 2026-12-25
+# DOMAIN: 51
 # DOMAIN-SUFFIX: 702
 # AND: 1
 # DOMAIN-KEYWORD: 6
 # IP-CIDR: 22
 # IP-CIDR6: 0
-# TOTAL: 779
+# TOTAL: 782
 # ChatGPT / Codex、Claude、OpenAI 依赖、Muse / Meta AI 和 Grok / xAI 已迁移到 chatgpt.list。
 
 DOMAIN-SUFFIX,perplexity.ai
@@ -834,3 +834,8 @@ DOMAIN,an.facebook.com
 DOMAIN,analytics.facebook.com
 DOMAIN,graph.facebook.com
 DOMAIN,web.facebook.com
+
+# 沉浸式翻译（从 Google.list 迁入）
+DOMAIN,config.immersivetranslate.com
+DOMAIN,ai.immersivetranslate.com
+DOMAIN,assets.immersivetranslate.cn

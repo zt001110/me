@@ -1,4 +1,4 @@
-# ChatGPT / Codex / Claude / Devin / Grok 分流
+# ChatGPT / Codex / Claude / Devin / Grok / Google AI 分流
 
 `rule/chatgpt.list` 用于 Surge `RULE-SET`，规则不内置策略名。逗号后没有空格。
 它从 `AI.list` 的原 OpenAI 段拆出登录、API、静态资源、上传文件、语音、
@@ -92,6 +92,26 @@ Grok Bot 官网和 Grok 登录由现有后缀覆盖。桌面端还使用 Cursor 
 - [Grok Build 文档](https://docs.x.ai/build/overview)
 - [Grok Bot 官方网络域名](https://docs.x.ai/grok-bot/proxies#allow-these-domain-patterns)
 - [X Subscription 账号域名](https://docs.x.ai/x-subscription/sign-in-domains)
+
+## Google AI / Antigravity / Gemini
+
+按个人分流需要，将 Google Antigravity、Gemini 及其他 Google AI 应用的域名集中加入 `rule/chatgpt.list`，统一使用当前策略：
+
+- **Google Antigravity**：`antigravity.google`、`antigravity.google.com`、`antigravity-unleash.goog`、`antigravity-pa.googleapis.com`、`antigravity.googleapis.com`、`antigravity.static.usercontent.goog`，以及 Cloud Code 生产 / 预发端点（`cloudcode-pa.googleapis.com`、`daily-cloudcode-pa.googleapis.com`、`autopush-cloudcode-pa.googleapis.com`）。
+- **Gemini 网页 / 移动端 / API / Workspace AI**：`gemini.google`、`gemini.google.com`、`gemini.gstatic.com`、`bard.google.com`、`ai.google`、`g.ai`、`generativeai.google`、`generativelanguage.googleapis.com`、`geller-pa.googleapis.com`、`proactivebackend-pa.googleapis.com`、`robinfrontend-pa.googleapis.com`、`geminiweb-pa.clients*.google.com`、`appsgenaiserver-pa.*` 及 `optimizationguide-pa.googleapis.com`。
+- **Google AI Studio / MakerSuite / DeepMind / Gemma**：`deepmind.com`、`deepmind.google`、`gemma.ai`、`ai.dev`、`ai.google.dev`、`ai.studio`、`aistudio.google.com`、`makersuite.google.com`、`alkalicore-pa.clients*.google.com`、`alkalimakersuite-pa.clients*.google.com`、`alkalimakersuiteapplets.pa.clients*.google.com`、`webchannel-alkalimakersuite-pa.clients*.google.com`。
+- **Gemini Code Assist / Android Studio AI / Vertex AI**：`codeassist.google.com`、`cloudaicompanion.googleapis.com`、`aicode.*`、`aida.googleapis.com`、`aiplatform.googleapis.com` 及通配 `*-aiplatform.googleapis.com`。
+- **NotebookLM / Jules / Stitch / Google Labs / Flow / Opal / Firebase Studio (IDX) / Colab**：`notebook.google` / `notebook.google.com`、`notebooklm.google` / `notebooklm.google.com`、`labstailwind.pa.googleapis.com`、`notebooklm-pa.googleapis.com`、`notebooklm.googleapis.com`、`jules.google` / `jules.google.com`、`stitch.withgoogle.com`、`labs.google` / `labs.google.com`、`aisandbox-pa.googleapis.com`、`flow.google` / `flow.google.com`、`opal.google` / `opal.google.com` / `opal.withgoogle.com`、`idx.google.com`、`idx.dev`、`studio.firebase.google.com`、`colab.google` / `colab.research.google.com`。
+
+参考来源：`v2fly/domain-list-community` 的 `data/google-deepmind` 清单及 Antigravity / Cloud Code 官方与预发端点；核对日期：2026-12-25。
+
+原 `rule/Google.list` 保留并汇总非 AI 的 Google 常规规则，按用途清晰拆分如下：
+
+- 非 AI 的 Google 常规规则统一留在 `rule/Google.list`（含原 `Global.list` 中的 `goog`、`appspot.com`、`firebaseio.com`、`1e100` 等条目）。
+- `Google.list` 中的 `google.com`、`googleapis.com`、`gstatic.com`、`withgoogle.com`、`firebaseapp.com`、`googlesource.com`、`google.dev` 和 `goog` 均改为 Surge `AND` / `NOT` 逻辑规则，排除 `chatgpt.list` 已覆盖的所有对应主机、后缀或通配范围，避免交叉覆盖。
+- YouTube 缺失的核心视频域名 `googlevideo.com`、`video.google.com` 归入 `rule/GlobalMedia.list`。
+- Gmail（`gmail.com`）保留在 `rule/Global.list`（并移除了 `imap`/`pop`/`smtp.gmail.com` 冗余子域）。
+- 原误放在 `Google.list` 的沉浸式翻译 3 条规则迁入 `rule/AI.list`。
 
 ## 使用
 

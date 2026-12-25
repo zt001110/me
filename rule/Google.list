@@ -1,64 +1,40 @@
 # NAME: Google
 # AUTHOR: MLITM
 # REPO: https://github.com/zt001110/me
-# UPDATED: 2026-11-18
-# DOMAIN: 50
-# DOMAIN-SUFFIX: 704
+# UPDATED: 2026-12-25
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 657
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 28
 # IP-CIDR6: 0
 # PROCESS-NAME: 6
-# AND: 5
-# TOTAL: 796
+# AND: 8
+# TOTAL: 703
 
-# NAME: notebooklm
-DOMAIN-SUFFIX,notebooklm.google.com
-DOMAIN-SUFFIX,notebooklm.google
+# Google 常规服务规则（非 AI / 非 YouTube / 非 Gmail）。
+# - Google AI / Antigravity / Gemini 等规则已迁入 rule/chatgpt.list
+# - YouTube 相关域名归属 rule/GlobalMedia.list
+# - Gmail（gmail.com）保留在 rule/Global.list
+# - 沉浸式翻译 3 条规则已迁入 rule/AI.list
 
-# NAME: gemini
-DOMAIN,gemini.google.com
-DOMAIN,stitch.withgoogle.com
-DOMAIN,people-pa.clients6.google.com
-DOMAIN,t0.gstatic.com
-DOMAIN,t1.gstatic.com
-DOMAIN,t3.gstatic.com
-DOMAIN,waa-pa.clients6.google.com
-DOMAIN,www.google-analytics.com
-DOMAIN,www.googletagmanager.com
-DOMAIN,optimizationguide-pa.googleapis.com
-DOMAIN,config.immersivetranslate.com
-DOMAIN,ai.immersivetranslate.com
-DOMAIN,assets.immersivetranslate.cn
-DOMAIN,beacons.gcp.gvt2.com
-DOMAIN,ai.google.dev
-DOMAIN,aida.googleapis.com
-DOMAIN,aistudio.google.com
-DOMAIN,alkalicore-pa.clients6.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN,bard.google.com
-DOMAIN,deepmind.com
-DOMAIN,deepmind.google
-DOMAIN,geller-pa.googleapis.com
-DOMAIN,generativeai.google
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN,makersuite.google.com
-DOMAIN,proactivebackend-pa.googleapis.com
-DOMAIN-SUFFIX,withgoogle.com
-AND,((DOMAIN-SUFFIX,google.com),(NOT,((DOMAIN,accounts.google.com))))
+# 宽泛后缀排除逻辑（排除 chatgpt.list 中已收录的 Google AI 域名）
+AND,((DOMAIN-SUFFIX,google.com),(NOT,((DOMAIN,accounts.google.com))),(NOT,((DOMAIN,apis.google.com))),(NOT,((DOMAIN-SUFFIX,antigravity.google.com))),(NOT,((DOMAIN-SUFFIX,gemini.google.com))),(NOT,((DOMAIN-SUFFIX,bard.google.com))),(NOT,((DOMAIN,geminiweb-pa.clients.google.com))),(NOT,((DOMAIN,geminiweb-pa.clients6.google.com))),(NOT,((DOMAIN,appsgenaiserver-pa.clients.google.com))),(NOT,((DOMAIN,appsgenaiserver-pa.clients6.google.com))),(NOT,((DOMAIN-SUFFIX,aistudio.google.com))),(NOT,((DOMAIN-SUFFIX,makersuite.google.com))),(NOT,((DOMAIN,alkalicore-pa.clients.google.com))),(NOT,((DOMAIN,alkalicore-pa.clients6.google.com))),(NOT,((DOMAIN,alkalimakersuite-pa.clients.google.com))),(NOT,((DOMAIN,alkalimakersuite-pa.clients6.google.com))),(NOT,((DOMAIN,alkalimakersuiteapplets.pa.clients.google.com))),(NOT,((DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com))),(NOT,((DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com))),(NOT,((DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com))),(NOT,((DOMAIN-SUFFIX,codeassist.google.com))),(NOT,((DOMAIN,aicode.clients.google.com))),(NOT,((DOMAIN,aicode.clients6.google.com))),(NOT,((DOMAIN-SUFFIX,notebook.google.com))),(NOT,((DOMAIN-SUFFIX,notebooklm.google.com))),(NOT,((DOMAIN-SUFFIX,jules.google.com))),(NOT,((DOMAIN-SUFFIX,labs.google.com))),(NOT,((DOMAIN-SUFFIX,flow.google.com))),(NOT,((DOMAIN-SUFFIX,opal.google.com))),(NOT,((DOMAIN-SUFFIX,idx.google.com))),(NOT,((DOMAIN-SUFFIX,studio.firebase.google.com))),(NOT,((DOMAIN-SUFFIX,colab.research.google.com))))
+AND,((DOMAIN-SUFFIX,googleapis.com),(NOT,((DOMAIN,storage.googleapis.com))),(NOT,((DOMAIN,fonts.googleapis.com))),(NOT,((DOMAIN,identitytoolkit.googleapis.com))),(NOT,((DOMAIN,securetoken.googleapis.com))),(NOT,((DOMAIN,content-firebaseappcheck.googleapis.com))),(NOT,((DOMAIN,antigravity-pa.googleapis.com))),(NOT,((DOMAIN,antigravity.googleapis.com))),(NOT,((DOMAIN,cloudcode-pa.googleapis.com))),(NOT,((DOMAIN,daily-cloudcode-pa.googleapis.com))),(NOT,((DOMAIN,autopush-cloudcode-pa.googleapis.com))),(NOT,((DOMAIN,generativelanguage.googleapis.com))),(NOT,((DOMAIN,geller-pa.googleapis.com))),(NOT,((DOMAIN,proactivebackend-pa.googleapis.com))),(NOT,((DOMAIN,robinfrontend-pa.googleapis.com))),(NOT,((DOMAIN,appsgenaiserver-pa.googleapis.com))),(NOT,((DOMAIN,optimizationguide-pa.googleapis.com))),(NOT,((DOMAIN,cloudaicompanion.googleapis.com))),(NOT,((DOMAIN,aicode.googleapis.com))),(NOT,((DOMAIN,aida.googleapis.com))),(NOT,((DOMAIN,aiplatform.googleapis.com))),(NOT,((DOMAIN-WILDCARD,*-aiplatform.googleapis.com))),(NOT,((DOMAIN,labstailwind.pa.googleapis.com))),(NOT,((DOMAIN,notebooklm-pa.googleapis.com))),(NOT,((DOMAIN,notebooklm.googleapis.com))),(NOT,((DOMAIN,aisandbox-pa.googleapis.com))))
+AND,((DOMAIN-SUFFIX,gstatic.com),(NOT,((DOMAIN,fonts.gstatic.com))),(NOT,((DOMAIN-SUFFIX,gemini.gstatic.com))))
+AND,((DOMAIN-SUFFIX,withgoogle.com),(NOT,((DOMAIN-SUFFIX,stitch.withgoogle.com))),(NOT,((DOMAIN-SUFFIX,opal.withgoogle.com))))
+AND,((DOMAIN-SUFFIX,firebaseapp.com),(NOT,((DOMAIN,exa2-fb170.firebaseapp.com))))
+AND,((DOMAIN-SUFFIX,googlesource.com),(NOT,((DOMAIN-WILDCARD,*-review.googlesource.com))))
+AND,((DOMAIN-SUFFIX,google.dev),(NOT,((DOMAIN-SUFFIX,ai.google.dev))))
+AND,((DOMAIN-SUFFIX,goog),(NOT,((DOMAIN-SUFFIX,antigravity-unleash.goog))),(NOT,((DOMAIN,antigravity.static.usercontent.goog))))
+
+# 从 Global.list 汇总迁入的非 AI Google 规则
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-KEYWORD,1e100
+
+# Google 常规域名、关键词、IP 与进程规则
 DOMAIN-SUFFIX,googleusercontent.com
-AND,((DOMAIN-SUFFIX,googleapis.com),(NOT,((DOMAIN,storage.googleapis.com))),(NOT,((DOMAIN,fonts.googleapis.com))),(NOT,((DOMAIN,identitytoolkit.googleapis.com))),(NOT,((DOMAIN,securetoken.googleapis.com))),(NOT,((DOMAIN,content-firebaseappcheck.googleapis.com))))
-AND,((DOMAIN-SUFFIX,gstatic.com),(NOT,((DOMAIN,fonts.gstatic.com))))
 DOMAIN-SUFFIX,recaptcha.net
-
-# NAME: Google / Antigravity
-# Moved from Global.list, GlobalMedia.list, Game.list, chinese.list, cnlan.list
-DOMAIN,antigravity.google
-DOMAIN,one.google.com
-DOMAIN,play.google.com
-DOMAIN,jnn-pa.googleapis.com
-DOMAIN,firebaselogging-pa.googleapis.com
-DOMAIN,googleads.g.doubleclick-cn.net
-DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,0emm.com
@@ -77,7 +53,6 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
-DOMAIN-SUFFIX,ai.ytimg.com
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
 DOMAIN-SUFFIX,ampproject.net
@@ -99,9 +74,6 @@ DOMAIN-SUFFIX,baselinestudy.com
 DOMAIN-SUFFIX,baselinestudy.org
 DOMAIN-SUFFIX,bazel.build
 DOMAIN-SUFFIX,bdn.dev
-DOMAIN-SUFFIX,beacons.gvt2.com
-DOMAIN-SUFFIX,beacons2.gvt2.com
-DOMAIN-SUFFIX,beacons3.gvt2.com
 DOMAIN-SUFFIX,beatthatquote.com
 DOMAIN-SUFFIX,blink.org
 DOMAIN-SUFFIX,blogspot.ae
@@ -227,7 +199,6 @@ DOMAIN-SUFFIX,dartsearch.net
 DOMAIN-SUFFIX,data-vocabulary.org
 DOMAIN-SUFFIX,dataliberation.org
 DOMAIN-SUFFIX,debugproject.com
-DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deja.com
 DOMAIN-SUFFIX,deps.dev
 DOMAIN-SUFFIX,deps.info
@@ -249,7 +220,6 @@ DOMAIN-SUFFIX,fastlane.ci
 DOMAIN-SUFFIX,fastlane.tools
 DOMAIN-SUFFIX,fflick.com
 DOMAIN-SUFFIX,financeleadsonline.com
-AND,((DOMAIN-SUFFIX,firebaseapp.com),(NOT,((DOMAIN,exa2-fb170.firebaseapp.com))))
 DOMAIN-SUFFIX,flutter.dev
 DOMAIN-SUFFIX,flutterapp.com
 DOMAIN-SUFFIX,foofle.com
@@ -260,7 +230,6 @@ DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.dev
 DOMAIN-SUFFIX,g.page
 DOMAIN-SUFFIX,gateway.dev
-DOMAIN-SUFFIX,gcp.gvt2.com
 DOMAIN-SUFFIX,gcpnode.com
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,gerritcodereview.com
@@ -406,7 +375,6 @@ DOMAIN-SUFFIX,google.com.vn
 DOMAIN-SUFFIX,google.cv
 DOMAIN-SUFFIX,google.cz
 DOMAIN-SUFFIX,google.de
-DOMAIN-SUFFIX,google.dev
 DOMAIN-SUFFIX,google.dj
 DOMAIN-SUFFIX,google.dk
 DOMAIN-SUFFIX,google.dm
@@ -526,7 +494,6 @@ DOMAIN-SUFFIX,googleplay.com
 DOMAIN-SUFFIX,googleplex.com
 DOMAIN-SUFFIX,googleplus.com
 DOMAIN-SUFFIX,googlescholar.com
-AND,((DOMAIN-SUFFIX,googlesource.com),(NOT,((DOMAIN-WILDCARD,*-review.googlesource.com))))
 DOMAIN-SUFFIX,googlestore.com
 DOMAIN-SUFFIX,googlesverige.com
 DOMAIN-SUFFIX,googlesyndication-cn.com
@@ -618,15 +585,11 @@ DOMAIN-SUFFIX,picasaweb.org
 DOMAIN-SUFFIX,picnik.com
 DOMAIN-SUFFIX,pittpatt.com
 DOMAIN-SUFFIX,pixate.com
-DOMAIN-SUFFIX,pki.goog
 DOMAIN-SUFFIX,plus.codes
 DOMAIN-SUFFIX,polymer-project.org
 DOMAIN-SUFFIX,polymerproject.org
 DOMAIN-SUFFIX,postini.com
 DOMAIN-SUFFIX,privacysandbox.com
-DOMAIN-SUFFIX,prod-controlbe.floonet.goog
-DOMAIN-SUFFIX,prod-databe.floonet.goog
-DOMAIN-SUFFIX,prod.databe.floonet.goog
 DOMAIN-SUFFIX,projectara.com
 DOMAIN-SUFFIX,projectbaseline.com
 DOMAIN-SUFFIX,publishproxy.com
@@ -647,10 +610,6 @@ DOMAIN-SUFFIX,questvisual.com
 DOMAIN-SUFFIX,quickoffice.com
 DOMAIN-SUFFIX,quiksee.com
 DOMAIN-SUFFIX,redhotlabs.com
-DOMAIN-SUFFIX,redirector.gcpcdn.gvt1.com
-DOMAIN-SUFFIX,redirector.gvt1.com
-DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com
-DOMAIN-SUFFIX,redirector.snap.gvt1.com
 DOMAIN-SUFFIX,registry.google
 DOMAIN-SUFFIX,revolv.com
 DOMAIN-SUFFIX,ridepenguin.com
@@ -667,9 +626,6 @@ DOMAIN-SUFFIX,shattered.io
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,solveforx.com
 DOMAIN-SUFFIX,stadia.dev
-DOMAIN-SUFFIX,staging-controlbe.floonet.goog
-DOMAIN-SUFFIX,staging-databe.floonet.goog
-DOMAIN-SUFFIX,staging.databe.floonet.goog
 DOMAIN-SUFFIX,stcroixmosquito.com
 DOMAIN-SUFFIX,stcroixmosquitoproject.com
 DOMAIN-SUFFIX,studywatchbyverily.com
@@ -680,7 +636,6 @@ DOMAIN-SUFFIX,stxmosquitoproject.net
 DOMAIN-SUFFIX,stxmosquitoproject.org
 DOMAIN-SUFFIX,synergyse.com
 DOMAIN-SUFFIX,teachparentstech.org
-DOMAIN-SUFFIX,telephony.goog
 DOMAIN-SUFFIX,thecleversense.com
 DOMAIN-SUFFIX,thegooglestore.com
 DOMAIN-SUFFIX,thinkquarterly.co.uk
@@ -689,7 +644,6 @@ DOMAIN-SUFFIX,thinkwithgoogle.com
 DOMAIN-SUFFIX,txcloud.net
 DOMAIN-SUFFIX,txvia.com
 DOMAIN-SUFFIX,unfiltered.news
-DOMAIN-SUFFIX,up.corp.goog
 DOMAIN-SUFFIX,up.gcp.googlers.com
 DOMAIN-SUFFIX,urchin.com
 DOMAIN-SUFFIX,useplannr.com
@@ -732,7 +686,6 @@ DOMAIN-SUFFIX,zukunftswerkstatt.de
 DOMAIN-SUFFIX,googledrive.com
 DOMAIN-KEYWORD,appspot
 DOMAIN-KEYWORD,blogspot
-DOMAIN-KEYWORD,gmail
 IP-CIDR,173.194.0.0/16
 IP-CIDR,74.125.0.0/16
 PROCESS-NAME,com.android.vending
@@ -741,34 +694,7 @@ PROCESS-NAME,com.google.android.gsf
 PROCESS-NAME,com.google.android.play.games
 PROCESS-NAME,googledrivefs.exe
 PROCESS-NAME,backupandsync
-DOMAIN,www.googleapis.com
-DOMAIN-SUFFIX,docs.google.com
-DOMAIN-SUFFIX,drive.google.com
 DOMAIN-SUFFIX,9to5google.com
-DOMAIN-SUFFIX,earth-pa.clients6.google.com
-DOMAIN-SUFFIX,earth.google.com
-DOMAIN-SUFFIX,kh.google.com
-DOMAIN-SUFFIX,khm.google.com
-DOMAIN-SUFFIX,khm.googleapis.com
-DOMAIN-SUFFIX,khm0.google.com
-DOMAIN-SUFFIX,khm0.googleapis.com
-DOMAIN-SUFFIX,khm1.google.com
-DOMAIN-SUFFIX,khm1.googleapis.com
-DOMAIN-SUFFIX,khm2.google.com
-DOMAIN-SUFFIX,khm2.googleapis.com
-DOMAIN-SUFFIX,khm3.google.com
-DOMAIN-SUFFIX,khm3.googleapis.com
-DOMAIN-SUFFIX,khmdb.google.com
-DOMAIN-SUFFIX,khmdb.googleapis.com
-DOMAIN-SUFFIX,mw1.google.com
-DOMAIN,alt1-mtalk.google.com
-DOMAIN,alt2-mtalk.google.com
-DOMAIN,alt3-mtalk.google.com
-DOMAIN,alt4-mtalk.google.com
-DOMAIN,alt5-mtalk.google.com
-DOMAIN,alt6-mtalk.google.com
-DOMAIN,alt7-mtalk.google.com
-DOMAIN,alt8-mtalk.google.com
 IP-CIDR,108.177.125.188/32
 IP-CIDR,142.250.10.188/32
 IP-CIDR,142.250.31.188/32
@@ -795,25 +721,7 @@ IP-CIDR,74.125.206.188/32
 IP-CIDR,74.125.23.188/32
 IP-CIDR,74.125.24.188/32
 IP-CIDR,74.125.28.188/32
-DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
-DOMAIN-SUFFIX,video.google.com
-DOMAIN-SUFFIX,wide-youtube.l.google.com
-DOMAIN-SUFFIX,youtube-ui.l.google.com
-DOMAIN-SUFFIX,youtube.googleapis.com
-DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN,clients4.google.com
 DOMAIN,dns.google
-DOMAIN,dl.google.com
 DOMAIN-SUFFIX,googletraveladservices.com
-DOMAIN-SUFFIX,connectivitycheck.gstatic.com
-
-
-# Shared Google Endpoints
-DOMAIN,mtalk.google.com
-DOMAIN,r1---sn-i3b7knse.gvt1.com
-DOMAIN,redirector.gvt1.com
-DOMAIN,update.googleapis.com
-

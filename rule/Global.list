@@ -1,19 +1,18 @@
 # NAME: Global
 # AUTHOR: MLITM
 # REPO: https://github.com/zt001110/me
-# UPDATED: 2026-11-23
-# DOMAIN: 85
-# DOMAIN-SUFFIX: 6172
-# DOMAIN-KEYWORD: 28
+# UPDATED: 2026-12-25
+# DOMAIN: 78
+# DOMAIN-SUFFIX: 6168
+# DOMAIN-KEYWORD: 27
 # AND: 21
 # IP-CIDR: 301
 # IP-CIDR6: 28
 # PROCESS-NAME: 24
-# TOTAL: 6659
+# TOTAL: 6647
 
 DOMAIN-SUFFIX,yzt.moe
 DOMAIN,yt3.ggpht.com
-DOMAIN,www.youtube-nocookie.com
 DOMAIN,i.ytimg.com
 DOMAIN,s.ytimg.com
 
@@ -40,13 +39,11 @@ DOMAIN,simg-ssl.duolingo.com
 DOMAIN,excess.duolingo.com
 DOMAIN,d35aaqx5ub95lt.cloudfront.net
 DOMAIN-SUFFIX,duolingo.com
-DOMAIN,www.recaptcha.net
 DOMAIN,configv2.unityads.unity3d.com
 DOMAIN,auction-load.unityads.unity3d.com
 DOMAIN,midas-bandits-prod.duolingo.com
 DOMAIN,p30-quota.icloud.com
 DOMAIN,stories.duolingo.com
-DOMAIN,app-measurement.com
 DOMAIN,drive-thru.duolingo.com
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,9cache.com
@@ -244,7 +241,6 @@ DOMAIN-SUFFIX,androidify.com
 DOMAIN-SUFFIX,androidtv.com
 DOMAIN-SUFFIX,api.ai
 DOMAIN-SUFFIX,apigee.com
-DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,blogblog.com
 DOMAIN-SUFFIX,blogger.com
 DOMAIN-SUFFIX,chrome.com
@@ -252,7 +248,6 @@ DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,debug.com
 DOMAIN-SUFFIX,dialogflow.com
 DOMAIN-SUFFIX,feedburner.com
-DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,getoutline.org
 DOMAIN-SUFFIX,gmail.com
@@ -271,7 +266,6 @@ DOMAIN-SUFFIX,widevine.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,zynamics.com
 DOMAIN-KEYWORD,.blogspot.
-DOMAIN-SUFFIX,goog
 # > Automattic
 AND,((DOMAIN-SUFFIX,gravatar.com),(NOT,((DOMAIN,s.gravatar.com))))
 DOMAIN-SUFFIX,tumblr.com
@@ -653,7 +647,6 @@ DOMAIN-SUFFIX,discord.store
 DOMAIN-SUFFIX,discord.tools
 DOMAIN-SUFFIX,discordactivities.com
 DOMAIN-SUFFIX,discordapp.io
-DOMAIN-SUFFIX,discordapp.page.link
 DOMAIN-SUFFIX,discordmerch.com
 DOMAIN-SUFFIX,discordpartygames.com
 DOMAIN-SUFFIX,discordsays.com
@@ -670,10 +663,7 @@ DOMAIN-SUFFIX,watchanimeattheoffice.com
 # TOTAL: 9
 
 DOMAIN,imap-mail.outlook.com
-DOMAIN,imap.gmail.com
-DOMAIN,pop.gmail.com
 DOMAIN,smtp-mail.outlook.com
-DOMAIN,smtp.gmail.com
 DOMAIN-SUFFIX,apple.imap.mail.yahoo.com
 DOMAIN-SUFFIX,m.hotmail.com
 
@@ -7896,7 +7886,6 @@ DOMAIN,az668014.vo.msecnd.net
 DOMAIN,beta.music.apple.com
 DOMAIN,clubhouse.pubnubapi.com
 DOMAIN,disk.yandex.com
-DOMAIN,voice.telephony.goog
 DOMAIN-SUFFIX,4everproxy.com
 DOMAIN-SUFFIX,4shared.com
 DOMAIN-SUFFIX,4sqi.net
@@ -8311,7 +8300,6 @@ DOMAIN-SUFFIX,zacebook.com
 DOMAIN-SUFFIX,zalmos.com
 DOMAIN-SUFFIX,zeutch.com
 DOMAIN-KEYWORD,.pinterest.
-DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
 DOMAIN-KEYWORD,appledaily
 DOMAIN-KEYWORD,avtb
